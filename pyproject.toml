@@ -1,0 +1,24 @@
+[project]
+name = "jaxa-earth-mcp"
+version = "0.1.0"
+description = "JAXA Earth API を Claude Code / Claude Desktop から扱う軽量 MCP ラッパー"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "OrbSeekr Labs" }]
+dependencies = [
+    "jaxa-earth>=0.1.6",
+    "mcp>=1.2.0",
+    "numpy",
+    "requests",
+]
+
+[project.scripts]
+jaxa-earth-mcp = "jaxa_earth_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["jaxa_earth_mcp"]
